@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e67ea1e6bd1a3ca4c9ab773700b4435f, type: 3}
+  m_Name: Product 14
+  m_EditorClassIdentifier: Assembly-CSharp::ProductData
+  productObject: {fileID: 5784903663316278278, guid: 3316ee8ffe1b7464786687abcea5bd2d, type: 3}
+  boxSize: 3
+  maxPrice: 10000
+  defectProbability: 40
